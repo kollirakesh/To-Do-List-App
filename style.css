@@ -1,0 +1,100 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    background-color: #1446A0;
+    display: flex;
+    justify-content: center;
+    
+}
+
+#icon {
+    display: inline-block;
+    width:50px;
+    height: 50px;
+    background-image: url("To-Do-List.jpg");
+    background-size: cover;
+    border-radius: 50%;
+}
+
+.Task-Container {
+  width: 100%;
+  list-style: none; 
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap:5px;
+  background-color: aliceblue;
+}
+
+li {
+    width:100%;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: space-between;
+}
+
+span {
+    width:80%;
+    flex-grow: 1;
+    background-color: blanchedalmond;
+    color: black;
+}
+
+.before{
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    background-color:#EB6534;
+    font-size: 20px;
+    border: none;
+}
+
+.after{
+    width:30px;
+    height:30px;
+    border-radius: 50%;
+    background-color:#AEC5EB;
+    font-size: 22px;
+    border: none;
+}
+
+
+
+.check {
+    text-decoration: line-through;
+}
+
+
+
+.container {
+    display:flex;
+    flex-wrap: wrap;
+    width:500px;
+    height:500px;
+    background-color: #2191FB;
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+
+#input { 
+    display: inline-block;
+    width: 80%;
+    height: 50px;
+    flex-grow: 1;
+    border-radius: 10px;
+    border: none;
+}
+
+#box1 {
+    width:40px;
+    height:40px;
+    background-color: #E9190F;  
+    border-radius: 50%;
+    border: none;
+    color: white;
+}
